@@ -1,11 +1,11 @@
-Elegimos 7 patrones de diseño los cuales son:
+Elegimos 5 patrones de diseño los cuales son:
 
-[1. Patrón De Diseño 1](PatrónDeDiseño1)
+[1. Strategy](Strategy)
 
-[2. Patrón De Diseño 2](PatrónDeDiseño2)
+[2. Observer](Observer)
 
-[3. Patrón De Diseño 3](PatrónDeDiseño3)
+[3. Factory Method](FactoryMethod)
 
-[4. Patrón De Diseño 4](PatrónDeDiseño4)
+[4. Facade](Facade)
 
-[5. Patrón De Diseño 5](PatrónDeDiseño5)
+[5. Builder](Builder)
