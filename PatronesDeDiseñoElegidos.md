@@ -11,3 +11,5 @@ Elegimos 6 patrones de diseño los cuales son:
 [5. Patrón De Diseño 5](PatrónDeDiseño5)
 
 [6. Patrón De Diseño 6](PatrónDeDiseño6)
+
+[7. Patrón De Diseño 7](PatrónDeDiseño7)
