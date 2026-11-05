@@ -9,10 +9,8 @@ Componentes técnicos:
 * Maven
 * Encapsulamiento
 * Aplicación de principios SOLID
-* DTO
-* DAO
 * Archivos
-* Patrones De Diseño
+* Patrones De Diseño: DAO, DTO, Strategy, Observer, Factory Method, Facade y Builder
 * Desarrollado por: David Santiago Granja Espinosa Y Juan Enrique Galeano Vargas
 
 Asesorado por: Claudia Marcela Cifuentes
