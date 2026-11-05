@@ -18,4 +18,12 @@
 
 [Diagrama De Clases - Tercer Patrón](DiagramaDeClases-TercerPatrón)
 
+[Diagrama De Clases - Cuarto Patrón](DiagramaDeClases-CuartoPatrón)
+
+[Diagrama De Clases - Quinto Patrón](DiagramaDeClases-QuintoPatrón)
+
+[Diagrama De Clases - Sexto Patrón](DiagramaDeClases-SextoTercerPatrón)
+
+[Diagrama De Clases - Septimo Patrón](DiagramaDeClases-SeptimoPatrón)
+
 [Diagramas De Secuencia Del Flujo Principal](DiagramasDeSecuenciaDelFlujoPrincipal)
