@@ -1,4 +1,4 @@
-Patrón De Diseño 1:
+###  Patrón De Diseño 1
 
 [Problema Concreto](ProblemaConcreto)
 
