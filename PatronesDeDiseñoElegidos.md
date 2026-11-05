@@ -1,4 +1,4 @@
-Elegimos 6 patrones de diseño los cuales son:
+Elegimos 7 patrones de diseño los cuales son:
 
 [1. Patrón De Diseño 1](PatrónDeDiseño1)
 
