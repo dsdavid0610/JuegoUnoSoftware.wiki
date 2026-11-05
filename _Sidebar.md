@@ -22,8 +22,4 @@
 
 [Diagrama De Clases - Quinto Patrón](DiagramaDeClases-QuintoPatrón)
 
-[Diagrama De Clases - Sexto Patrón](DiagramaDeClases-SextoTercerPatrón)
-
-[Diagrama De Clases - Septimo Patrón](DiagramaDeClases-SeptimoPatrón)
-
 [Diagramas De Secuencia Del Flujo Principal](DiagramasDeSecuenciaDelFlujoPrincipal)
