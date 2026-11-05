@@ -6,8 +6,8 @@ Elegimos 6 patrones de diseño los cuales son:
 
 [3. Patrón De Diseño 3](PatrónDeDiseño3)
 
-[4. Patrón De Diseño 1](PatrónDeDiseño4)
+[4. Patrón De Diseño 4](PatrónDeDiseño4)
 
-[5. Patrón De Diseño 2](PatrónDeDiseño5)
+[5. Patrón De Diseño 5](PatrónDeDiseño5)
 
-[6. Patrón De Diseño 3](PatrónDeDiseño6)
+[6. Patrón De Diseño 6](PatrónDeDiseño6)
