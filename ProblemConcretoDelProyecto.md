@@ -1,1 +1,2 @@
+## Problema Concreto Del Proyecto
 En el juego Uno hay varios tipos de cartas (Numéricas, especiales y comodines). Si todas se crearan dentro de la clase JuegoUno, habría que usar muchos condicionales para saber qué tipo de carta se necesita. Esto haría el código más largo y complicado de cambiar si se quiere añadir más tipos de cartas
