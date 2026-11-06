@@ -1,0 +1,16 @@
+## Funcionalidades que se implementarán
+* Crear partidas con un jugador real y varios robots
+* Repartir 7 cartas a cada participante
+* Mostrar las cartas del jugador y la carta que está en la mesa
+* Permitir jugar cartas según las reglas establecidas
+* Permitir robar cartas cuando no se pueda jugar
+* Implementar cartas especiales: Salta, Reserva, +2, +4 y Cambio de color
+* Permitir acumular penalizaciones cuando las reglas de la partida lo establezcan
+* Detectar cuándo un jugador gana una ronda
+* Calcular y mostrar los puntajes
+* Ejecutar el juego mediante una interfaz gráfica
+
+## Funcionalidad que se dejarán fuera
+* Modo multijugador por internet ya que requiere comununicación
+* Aplicación móvil porque el desarrollo está enfocado en Java
+* Base de datos porque el proyecto manejará la información mediante archivos
