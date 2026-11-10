@@ -12,14 +12,14 @@
 
 [Diagrama De Clases (General)](DiagramaDeClases(General))
 
-[Diagrama De Clases - Primer Patrón](DiagramaDeClases-PrimerPatrón)
+[Diagrama De Clases - Strategy](DiagramaDeClases-Strategy)
 
-[Diagrama De Clases - Segundo Patrón](DiagramaDeClases-SegundoPatrón)
+[Diagrama De Clases - Observer](DiagramaDeClases-Observer)
 
-[Diagrama De Clases - Tercer Patrón](DiagramaDeClases-TercerPatrón)
+[Diagrama De Clases - Factory Method](DiagramaDeClases-FactoryMethod)
 
-[Diagrama De Clases - Cuarto Patrón](DiagramaDeClases-CuartoPatrón)
+[Diagrama De Clases - Facade](DiagramaDeClases-Facade)
 
-[Diagrama De Clases - Quinto Patrón](DiagramaDeClases-QuintoPatrón)
+[Diagrama De Clases - Builder](DiagramaDeClases-Builder)
 
 [Diagramas De Secuencia Del Flujo Principal](DiagramasDeSecuenciaDelFlujoPrincipal)
