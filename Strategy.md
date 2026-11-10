@@ -13,11 +13,11 @@ El patrón Strategy permite tener diferentes formas de realizar una misma tarea 
 Se definio implementar todas las decisiones de los robots mediantes condicionales (if y else) dentro de una sola clase. Se descartó porque aumentaría el tamaño del código y dificultaría agregar nuevas estrategias sin modificar las existentes
 
 * ## Ventajas
-1.	Facilita agregar nuevas estrategias: Permite modificar e implementar nuevos comportamientos para los robots sin tener que midificar toda la lógica del juego
-2.	Reduce el uso de condicionales: Evita que al poner if, else, entre otros, se genere un código bastante extenso
-3.	Mejora la organización del código: Cada estrategia tiene su propia clase y responsabilidad
-4.	Permite cmodificar el comportamiento: Se puede seleccionar otra estrategia para un robot sin modificar las demás clases
-5.	Facilita las pruebas: Cada estrategia se puede probar de manera independiente
+1.	Permite modificar e implementar nuevos comportamientos para los robots sin tener que midificar toda la lógica del juego
+2.	Evita que al poner if, else, entre otros, se genere un código bastante extenso
+3.	Cada estrategia tiene su propia clase y responsabilidad
+4.	Se puede seleccionar otra estrategia para un robot sin modificar las demás clases
+5.	Cada estrategia se puede probar de manera independiente
 
 * ## Desventajas
 1.	El sistema debe decidir qué comportamiento utiliza para cada robot
