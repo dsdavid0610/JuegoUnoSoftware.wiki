@@ -1,2 +1,2 @@
 ## Alternativa considerada y por qué se descartó
-Se definio implementar todas las deciciones de los robots mediantes condicionales (if y else) dentro de una sola clase. Se descartó porque aumentaría el tamaño del código y dificultaría agregar nuevas estrategias sin modificar las existentes
+Se definio implementar todas las decisiones de los robots mediantes condicionales (if y else) dentro de una sola clase. Se descartó porque aumentaría el tamaño del código y dificultaría agregar nuevas estrategias sin modificar las existentes
