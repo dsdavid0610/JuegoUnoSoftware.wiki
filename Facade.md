@@ -1,8 +1,32 @@
 ## 4. Facade
-* [Problema Concreto Del Proyecto](ProblemConcretoDelProyecto)
-* [Descripción Del Patrón](DescripciónDelPatrón)
-* [Correspondencia Entre Los Roles Del Patrón Y Las Clases Del Proyecto](CorrespondenciaEntreLosRolesDelPatrónYLasClasesDelProyecto)
-* [Alternativa](Alternativa)
-* [Ventajas](Ventajas)
-* [Desventajas](Desventajas)
-* [Relación Con Los Principios SOLID](RelaciónConLosPrincipiosSOLID)
+* ## Problema Concreto Del Proyecto
+
+* ## Descripción Del Patrón
+
+* ## Correspondencia Entre Los Roles Del Patrón Y Las Clases Del Proyecto
+| Rol del patrón | Clase del proyecto |
+| - | - |
+|  |  |
+|  |  |
+|  |  |
+* ## Alternativa
+
+* ## Ventajas
+1. 
+2. 
+3. 
+4. 
+5. 
+* ## Desventajas
+1. 
+2. 
+3. 
+* ## Relación Con Los Principios SOLID
+| Principio | Relación | 
+| - | - |
+| S |  | 
+| O |  | 
+| L |  | 
+| I |  | 
+| D |  | 
+* ## Conclusiones
