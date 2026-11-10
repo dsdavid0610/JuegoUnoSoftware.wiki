@@ -1,2 +1,2 @@
 ## Problema Concreto Del Proyecto
-En el juego Uno participan robots controlados por la computadora. Cada robot puede tomar decisiones diferentes al momento de seleccionar una carta, robar o elegir un color. Si todas estas decisiones estuvieran programadas dentro de una sola clase, sería difícil modiciar su comportamiento o agregar nuevas formas de jugarXD
+En el juego Uno participan robots controlados por la computadora. Cada robot puede tomar decisiones diferentes al momento de seleccionar una carta, robar o elegir un color. Si todas estas decisiones estuvieran programadas dentro de una sola clase, sería difícil modiciar su comportamiento o agregar nuevas formas de jugar
