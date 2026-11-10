@@ -4,7 +4,7 @@ Elegimos 5 patrones de diseño los cuales son:
 
 2. [Observer](Observer)
 
-3. [Factory Method](FactoryMethod)
+3. [Factory Method](Factory-Method)
 
 4. [Facade](Facade)
 
