@@ -1,2 +1,2 @@
 ## Descripción Del Patrón
-El patrón Factory Method ayuda a encargar la tarea de crear objetos a clases específicas. En lugar de crear cada carta de forma directa, se genera el tipo de carta que se necesita. Así, el proceso de creación se mantiene aparte de la lógica principal del juego
+El patrón Strategy permite tener diferentes formas de realizar una misma tarea sin necesidad de modificar la lógica principal del programa. Esto hace que cada estrategia se desarrolle por separado y se pueda cambiar dependiendo de lo que se necesite en el juego/partida
