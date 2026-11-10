@@ -1,2 +1,2 @@
 ## Problema Concreto Del Proyecto
-En el juego Uno hay varios tipos de cartas (Numéricas, especiales y comodines). Si todas se crearan dentro de la clase JuegoUno, habría que usar muchos condicionales para saber qué tipo de carta se necesita. Esto haría el código más largo y complicado de cambiar si se quiere añadir más tipos de cartas
+En el juego Uno participan robots controlados por la computadora. Cada robot puede tomar decisiones diferentes al momento de seleccionar una carta, robar o elegir un color. Si todas estas decisiones estuvieran programadas dentro de una sola clase, sería difícil modiciar su comportamiento o agregar nuevas formas de jugar
