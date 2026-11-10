@@ -12,6 +12,7 @@
 * Ejecutar el juego mediante una interfaz gráfica
 
 ## Funcionalidad que se dejarán fuera
-* Modo multijugador por internet ya que requiere comununicación
+* Modo multijugador por internet ya que requiere comununicación entre diferentes dispositivos
 * Aplicación móvil porque el desarrollo está enfocado en Java
-* Base de datos porque el proyecto manejará la información mediante archivos
+* Base de datos porque el proyecto no manejará almacenamiento constante de la información
+* Guardar y recuperar partidas anteriores porque el sistema está enfocado en partidas ejecutadas durante la sesión de juego actual
