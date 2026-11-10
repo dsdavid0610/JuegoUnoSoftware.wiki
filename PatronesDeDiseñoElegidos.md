@@ -1,11 +1,11 @@
 Elegimos 5 patrones de diseño los cuales son:
 
-[1. Strategy](Strategy)
+1. [Strategy](Strategy)
 
-[2. Observer](Observer)
+2. [Observer](Observer)
 
-[3. Factory Method](FactoryMethod)
+3. [Factory Method](FactoryMethod)
 
-[4. Facade](Facade)
+4. [Facade](Facade)
 
-[5. Builder](Builder)
+5. [Builder](Builder)
