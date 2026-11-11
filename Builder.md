@@ -24,9 +24,9 @@ Se consideró utilizar un constructor que recibiera todos los datos de configura
 * ## Relación Con Los Principios SOLID
 | Principio | Relación | 
 | - | - |
-| S |  | 
-| O |  | 
-| L |  | 
-| I |  | 
-| D |  | 
+| S | ConfiguracionPartida representa los datos de configuración, mientras que ConfiguracionPartida.Builder se encarga de construir el objeto paso a paso | 
+| O | Permite agregar nuevas opciones de configuración mediantes nuevos métodos en el Builder, sin tener que modificar necesariamente el códigi | 
+| L | No necesita Sustitución de Liskov ya que Builder no necesita utilizar herencia ni sustituir objetos de diferentes clases | 
+| I | No necesita Segregación de Interfaces ya que Builder no busca dividir interfaces grandes sino en facilitar la construcción de objetos | 
+| D | No necesita Inversión de Dependencias ya que Builder no hace que las clases dependan de abstracciones | 
 * ## Conclusiones
