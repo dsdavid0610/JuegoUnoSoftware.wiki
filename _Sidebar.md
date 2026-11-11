@@ -6,6 +6,8 @@
 
 [Patrones De Diseño Elegidos](PatronesDeDiseñoElegidos)
 
+[Conclusiones](Conclusiones)
+
 [Arquitectura General](ArquitecturaGeneral)
 
 [Diagrama De Casos De Uso](DiagramaDeCasosDeUso)
