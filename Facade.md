@@ -29,4 +29,3 @@ Inicialmente se consideró realizar las operaciones de lectura y de escrituro de
 | L | No necesita Sustitución de Liskov ya que no se requiere herencia ni sustitución de clases | 
 | I | No necesita Segregación de Interfaces ya que el facade busca simplificar, más no separar  | 
 | D | Ayuda a simplificar las clases utilizadas en VentanaUno para gestionar archivos | 
-* ## Conclusiones
