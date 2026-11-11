@@ -32,5 +32,3 @@ Se definio implementar todas las decisiones de los robots mediantes condicionale
 | L | Las diferentes estrategias pueden utilizarse mediante EstrategiaRobot siempre y cuando respeten el comportamiento definido por esa interfaz |
 | I | EstrategiaRobot debe implementar únicamente los métodos necesarios para definir el comportamiento de los robots |
 | D | Jugador debe depender de EstrategiaRobot y no directamente de RobotEstandar |
-
-* ## Conclusiones
