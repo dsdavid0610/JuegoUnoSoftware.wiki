@@ -11,7 +11,7 @@
 * Calcular y mostrar los puntajes
 * Ejecutar el juego mediante una interfaz gráfica
 
-## Funcionalidad que se dejarán fuera
+## Funcionalidades que se dejarán fuera
 * Modo multijugador por internet ya que requiere comununicación entre diferentes dispositivos
 * Aplicación móvil porque el desarrollo está enfocado en Java
 * Base de datos porque el proyecto no manejará almacenamiento constante de la información
