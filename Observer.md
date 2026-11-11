@@ -29,4 +29,3 @@ Se pensó en que se pudiera actualizar manualmente cada componente después de c
 | L | Cualquier clase que implemente ObservadorJuego puede utilizarse como observador, siempre que respete el comportamiento definido por la interfaz | 
 | I | ObservadorJuego debe definir únicamente los métodos necesarios para recibir las notificaicones de los cambios de la partida | 
 | D | JuegoUno se comunica con ObservadorJuego, en lugar de depende directamente de componentes gráficos como TableroPanel | 
-* ## Conclusiones
