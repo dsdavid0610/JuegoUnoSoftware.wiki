@@ -30,4 +30,3 @@ Se pensó en crear todas las cartas directamente utilizando carta (Constructor) 
 | L | Los diferentes creadores concretos deben poder utilizarse mediante la abstracción Creador | 
 | I | La abstracción del creador debe contener únicamente los métodos necesarios para realizar la creación de cartas | 
 | D | Las partes del sistema que necesitan crear cartas pueden depender de la abstracción del creador y no de las clases concretas que construyen cada tipo de carta | 
-* ## Conclusiones
