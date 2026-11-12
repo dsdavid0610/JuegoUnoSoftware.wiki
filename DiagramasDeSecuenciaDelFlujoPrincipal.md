@@ -1,5 +1,7 @@
 ## Diagrama De Secuencia - Strategy
 
+# Diagrama de secuencia - Strategy
+
 ```mermaid
 sequenceDiagram
     autonumber
@@ -63,7 +65,6 @@ sequenceDiagram
 
     V->>V: despuesDeJugada()
 ```
-## Diagrama De Secuencia - Observer 
 
 # Diagrama de secuencia - Observer
 
