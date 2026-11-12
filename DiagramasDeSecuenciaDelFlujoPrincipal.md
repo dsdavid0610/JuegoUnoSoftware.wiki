@@ -2,15 +2,6 @@
 
 * ## Diagrama de secuencia - Strategy
 
-
-<p>
-  <a href=<img width="7450" height="7145" alt="Robot Card Strategy Flow-2026-11-12-172648" src="https://github.com/user-attachments/assets/a4a1971f-d257-4b68-afcf-f4b69492b043" 
-">
-    Abrir diagrama en tamaño original
-  </a>
-</p>
-
-
 ```mermaid
 sequenceDiagram
     autonumber
