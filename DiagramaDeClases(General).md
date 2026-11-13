@@ -1,4 +1,4 @@
-Diagrama de clases UML – Juego UNO
+Diagrama De Clases General – Juego UNO
 
 ```mermaid
 classDiagram
