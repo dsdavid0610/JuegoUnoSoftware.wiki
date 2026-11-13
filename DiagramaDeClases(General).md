@@ -1,4 +1,4 @@
-Diagrama De Clases General – Juego UNO
+Diagrama De Clases General – Juego Uno
 
 ```mermaid
 classDiagram
