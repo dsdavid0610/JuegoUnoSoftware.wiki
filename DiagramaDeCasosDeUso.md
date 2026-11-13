@@ -1,11 +1,11 @@
-Diagrama De Casos De Uso — Juego UNO
+Diagrama De Casos De Uso — Juego Uno
 
 ```mermaid
 usecase-beta
     direction LR
     actor J("Jugador")
 
-    systemBoundary UNO["Sistema Juego UNO"]
+    systemBoundary UNO["Sistema Juego Uno"]
         A("Iniciar partida")
         B("Configurar nombre")
         C("Seleccionar robots")
