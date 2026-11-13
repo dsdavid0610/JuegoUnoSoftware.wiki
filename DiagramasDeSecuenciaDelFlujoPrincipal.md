@@ -66,7 +66,7 @@ sequenceDiagram
     V->>V: despuesDeJugada()
 ```
 
-* ###  Diagrama de secuencia - Observer
+* ###  Diagrama De Secuencia Patrón Observer — Juego Uno
 
 ```mermaid
 sequenceDiagram
