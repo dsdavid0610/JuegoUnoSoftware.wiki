@@ -37,3 +37,8 @@ usecase-beta
     M -- "turno automático" --> D
     I -- "fin de partida" --> N
 ```
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/25032cd9-5d30-4291-b994-93bdf17c00d1">
+    Abrir imagen en tamaño original
+  </a>
+</p>
