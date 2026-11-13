@@ -1,4 +1,4 @@
-Diagrama De Clases Patrón Strategy Juego Uno
+Diagrama De Clases Patrón Strategy — Juego Uno
 
 
 ```mermaid
