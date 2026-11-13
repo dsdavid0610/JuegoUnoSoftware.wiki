@@ -66,7 +66,7 @@ sequenceDiagram
     V->>V: despuesDeJugada()
 ```
 
-*# Diagrama de secuencia - Observer
+# Diagrama de secuencia - Observer
 
 ```mermaid
 sequenceDiagram
