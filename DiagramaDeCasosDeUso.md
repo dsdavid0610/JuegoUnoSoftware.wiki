@@ -38,7 +38,7 @@ usecase-beta
     I -- "fin de partida" --> N
 ```
 
-[**Abrir imagen en tamaño original**](```mermaid
+[**Abrir imagen en tamaño original**](mermaid
 usecase-beta
     direction LR
     actor J("Jugador")
@@ -73,5 +73,4 @@ usecase-beta
     A ..> : include C
     F ..> : extend D
     M -- "turno automático" --> D
-    I -- "fin de partida" --> N
-```)
+    I -- "fin de partida" --> N)
