@@ -1,6 +1,6 @@
 ## Diagramas De Secuencia 
 
-* ### Diagrama de secuencia - Strategy
+* ### Diagrama De Secuencia Patrón Strategy — Juego Uno
 
 ```mermaid
 sequenceDiagram
