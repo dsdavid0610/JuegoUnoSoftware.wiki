@@ -1,4 +1,4 @@
-# # Diagrama de casos de uso — Juego UNO
+Diagrama de casos de uso — Juego UNO
 
 ```mermaid
 usecase-beta
