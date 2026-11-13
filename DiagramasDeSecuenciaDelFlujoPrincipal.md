@@ -1,6 +1,6 @@
 ## Diagramas De Secuencia 
 
-* ## Diagrama de secuencia - Strategy
+* ### Diagrama de secuencia - Strategy
 
 ```mermaid
 sequenceDiagram
@@ -66,7 +66,7 @@ sequenceDiagram
     V->>V: despuesDeJugada()
 ```
 
-# Diagrama de secuencia - Observer
+*### Diagrama de secuencia - Observer
 
 ```mermaid
 sequenceDiagram
