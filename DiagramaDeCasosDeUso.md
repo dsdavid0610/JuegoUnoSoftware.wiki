@@ -1,7 +1,5 @@
 Diagrama De Casos De Uso — Juego Uno
 
-## Diagrama de Diseño Conceptual
-
 <p align="center">
   <a href="https://github.com/user-attachments/assets/224538e2-393f-4d69-8d10-168b86106dd4">
     Abrir imagen en tamaño original
