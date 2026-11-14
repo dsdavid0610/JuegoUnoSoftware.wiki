@@ -1,4 +1,19 @@
 Diagrama De Clases Patrón Facade — Juego Uno
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/beee0c1d-b3ae-4686-b4e8-8e105e788104">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/beee0c1d-b3ae-4686-b4e8-8e105e788104">
+  <img
+    src="https://github.com/user-attachments/assets/beee0c1d-b3ae-4686-b4e8-8e105e788104"
+    width="100%"
+  />
+</a>
+
+
 ```mermaid
 classDiagram
 direction TB
