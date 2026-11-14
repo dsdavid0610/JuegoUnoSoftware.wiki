@@ -1,4 +1,18 @@
 Diagrama De Clases Patrón Builder — Juego Uno
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/df810c6b-9ba2-4bbc-aabd-07f1942a09b6">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/df810c6b-9ba2-4bbc-aabd-07f1942a09b6">
+  <img
+    src="https://github.com/user-attachments/assets/df810c6b-9ba2-4bbc-aabd-07f1942a09b6"
+    width="100%"
+  />
+</a>
+
 ```mermaid
 classDiagram
 direction TB
