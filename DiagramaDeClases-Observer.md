@@ -1,4 +1,17 @@
 Diagrama De Clases Patrón Observer — Juego Uno
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/8d5627ec-2bb6-4f4a-9028-e22f5def1c66">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/8d5627ec-2bb6-4f4a-9028-e22f5def1c66">
+  <img
+    src="https://github.com/user-attachments/assets/8d5627ec-2bb6-4f4a-9028-e22f5def1c66"
+    width="100%"
+  />
+</a>
 ```mermaid
 classDiagram
 direction TB
