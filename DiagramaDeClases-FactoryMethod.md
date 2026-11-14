@@ -1,17 +1,18 @@
 Diagrama De Clases Patrón Factory Method — Juego Uno
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/4a0d6d81-2598-4344-b696-b82284f7c1cd">
+  <a href="https://github.com/user-attachments/assets/d54e05db-04bc-4f63-b7ad-f3318588140a">
     Abrir imagen en tamaño original
   </a>
 </p>
 
-<a href="https://github.com/user-attachments/assets/4a0d6d81-2598-4344-b696-b82284f7c1cd">
+<a href="https://github.com/user-attachments/assets/d54e05db-04bc-4f63-b7ad-f3318588140a">
   <img
-    src="https://github.com/user-attachments/assets/4a0d6d81-2598-4344-b696-b82284f7c1cd"
+    src="https://github.com/user-attachments/assets/d54e05db-04bc-4f63-b7ad-f3318588140a"
     width="100%"
   />
 </a>
+
 
 ```mermaid
 classDiagram
