@@ -82,6 +82,21 @@ sequenceDiagram
 
 * ###  Diagrama De Secuencia Patrón Observer — Juego Uno
 
+## Robot Card Observer Flow
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/cb9058d7-f637-4939-800c-ffe5013e1ab6">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/cb9058d7-f637-4939-800c-ffe5013e1ab6">
+  <img
+    src="https://github.com/user-attachments/assets/cb9058d7-f637-4939-800c-ffe5013e1ab6"
+    width="100%"
+  />
+</a>
+
 ```mermaid
 sequenceDiagram
     autonumber
