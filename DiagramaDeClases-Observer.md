@@ -12,6 +12,8 @@ Diagrama De Clases Patrón Observer — Juego Uno
     width="100%"
   />
 </a>
+
+
 ```mermaid
 classDiagram
 direction TB
