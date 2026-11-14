@@ -1,5 +1,20 @@
 Diagrama De Casos De Uso — Juego Uno
 
+## Diagrama de Diseño Conceptual
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/92bf0afc-f0c8-48aa-a2c3-4914ef71c8b4">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/92bf0afc-f0c8-48aa-a2c3-4914ef71c8b4">
+  <img
+    src="https://github.com/user-attachments/assets/92bf0afc-f0c8-48aa-a2c3-4914ef71c8b4"
+    width="100%"
+  />
+</a>
+
 ```mermaid
 usecase-beta
     direction LR
