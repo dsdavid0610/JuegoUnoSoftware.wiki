@@ -2,6 +2,20 @@
 
 * ### Diagrama De Secuencia Patrón Strategy — Juego Uno
 
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/609d1638-349c-47ea-ba4d-bf67dce256a5">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/609d1638-349c-47ea-ba4d-bf67dce256a5">
+  <img
+    src="https://github.com/user-attachments/assets/609d1638-349c-47ea-ba4d-bf67dce256a5"
+    width="100%"
+  />
+</a>
+
+
 ```mermaid
 sequenceDiagram
     autonumber
