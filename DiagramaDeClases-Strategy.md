@@ -1,4 +1,18 @@
 Diagrama De Clases Patrón Strategy — Juego Uno
+## Diagrama de Diseño Conceptual
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/d659dad6-1091-4968-97f6-39a49519a813">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/d659dad6-1091-4968-97f6-39a49519a813">
+  <img
+    src="https://github.com/user-attachments/assets/d659dad6-1091-4968-97f6-39a49519a813"
+    width="100%"
+  />
+</a>
 
 
 ```mermaid
