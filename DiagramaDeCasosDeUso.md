@@ -3,14 +3,14 @@ Diagrama De Casos De Uso — Juego Uno
 ## Diagrama de Diseño Conceptual
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/92bf0afc-f0c8-48aa-a2c3-4914ef71c8b4">
+  <a href="https://github.com/user-attachments/assets/224538e2-393f-4d69-8d10-168b86106dd4">
     Abrir imagen en tamaño original
   </a>
 </p>
 
-<a href="https://github.com/user-attachments/assets/92bf0afc-f0c8-48aa-a2c3-4914ef71c8b4">
+<a href="https://github.com/user-attachments/assets/224538e2-393f-4d69-8d10-168b86106dd4">
   <img
-    src="https://github.com/user-attachments/assets/92bf0afc-f0c8-48aa-a2c3-4914ef71c8b4"
+    src="https://github.com/user-attachments/assets/224538e2-393f-4d69-8d10-168b86106dd4"
     width="100%"
   />
 </a>
