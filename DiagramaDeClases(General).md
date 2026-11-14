@@ -1,5 +1,18 @@
 Diagrama De Clases General – Juego Uno
 
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/91dd17d7-c357-4e94-bd85-cb282385406f">
+    Abrir imagen en tamaño original
+  </a>
+</p>
+
+<a href="https://github.com/user-attachments/assets/91dd17d7-c357-4e94-bd85-cb282385406f">
+  <img
+    src="https://github.com/user-attachments/assets/91dd17d7-c357-4e94-bd85-cb282385406f"
+    width="100%"
+  />
+</a>
+
 ```mermaid
 classDiagram
 direction TB
